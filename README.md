@@ -105,12 +105,12 @@ plt.show()
 ## Output
 
 ### Original Image
+<img width="227" height="410" alt="download" src="https://github.com/user-attachments/assets/0416cbce-6d00-447e-94ef-3972be549e7e" />
 
-<img width="456" height="470" alt="download" src="https://github.com/user-attachments/assets/cf0005a0-2994-402c-9043-95adf11f646d" />
 
 ###  Global Thresholding , Adaptive Thresholding and Otsu's Method
+<img width="456" height="470" alt="download" src="https://github.com/user-attachments/assets/cf0005a0-2994-402c-9043-95adf11f646d" />
 
-<img width="227" height="410" alt="download" src="https://github.com/user-attachments/assets/0416cbce-6d00-447e-94ef-3972be549e7e" />
 
 ---
 
